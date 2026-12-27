@@ -1,25 +1,26 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-CA">
 <head>
   {% include head.html %}
 </head>
 <body>
-  <button class="theme-switch" onclick="toggleTheme()" aria-label="Toggle theme">
-    <span class="icon" data-theme-icon>🌙</span>
-  </button>
+  <a class="skip-link" href="#content">Skip to content</a>
 
-  <nav class="site-nav">
-    <a href="/" class="nav-link">Home</a>
-    <a href="/about" class="nav-link">About</a>
-    <a href="/projects" class="nav-link">Projects</a>
-    <a href="/writing" class="nav-link">Writing</a>
-  </nav>
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Main">
+      <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a>
+      <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
+      <a href="{{ '/projects/' | relative_url }}"{% if page.url == '/projects/' %} aria-current="page"{% endif %}>Projects</a>
+      <a href="{{ '/writing/' | relative_url }}"{% if page.url == '/writing/' %} aria-current="page"{% endif %}>Writing</a>
+    </nav>
+    <button class="theme-switch" type="button" data-theme-toggle hidden>Dark mode</button>
+  </header>
 
-  <main class="content">
+  <main id="content" class="content">
     {{ content }}
   </main>
 
-  <footer>
+  <footer class="site-footer">
     <p>© {{ site.time | date: "%Y" }} Steven McAvoy</p>
   </footer>
 </body>

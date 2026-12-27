@@ -4,12 +4,12 @@ title: "Writing"
 permalink: /writing/
 ---
 
-# Writing - TBD
+# Writing
 
-## Latest Articles
-- [Article Title](https://substack-url)  
-  Brief description of the article
-- [Another Article](https://substack-url)  
-  Brief description of the article
+No articles yet. In the meantime, have a look at my [projects](/projects/).
 
-[Read more on Substack →](https://your-substack-url)
+<!-- When there's something to link, replace the line above with entries like:
+## [Article Title](https://substack-url)
+
+Brief description of the article
+-->
